@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116396023788",
+    "project_id": "mi-app-gdp-2025",
+    "storage_bucket": "mi-app-gdp-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116396023788:android:7914a2c8f5bb09249a6ac9",
+        "android_client_info": {
+          "package_name": "com.example.mi_app_bienvenida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBstVvUZ3UdgzlwzVpWrwSW1SsNAn3yZ94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
